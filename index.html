@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: tomato;
+            color: white;
+            padding: 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            container-type: inline-size;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .restaurant-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card p {
+            margin-top: 10px;
+        }
+
+        @media (min-width: 600px) {
+            .restaurant-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 900px) {
+            .restaurant-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @container (max-width: 400px) {
+            .card {
+                padding: 12px;
+            }
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+            <h2>Foodie</h2>
+
+            <nav>
+                <a href="#">Home</a>
+                <a href="#restaurants">Restaurants</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container" id="restaurants">
+
+        <h2>Popular Restaurants</h2>
+
+        <div class="restaurant-grid">
+
+            <div class="card">
+                <h3>Spice Garden</h3>
+                <p>Indian Food</p>
+                <p>Menu: Biryani, Meals, Paneer Curry</p>
+            </div>
+
+            <div class="card">
+                <h3>Burger House</h3>
+                <p>Burgers and Fast Food</p>
+                <p>Menu: Cheese Burger, Fries, Sandwich</p>
+            </div>
+
+            <div class="card">
+                <h3>Pizza Palace</h3>
+                <p>Italian Food</p>
+                <p>Menu: Margherita Pizza, Pasta, Garlic Bread</p>
+            </div>
+
+            <div class="card">
+                <h3>Royal Kitchen</h3>
+                <p>South Indian Food</p>
+                <p>Menu: Dosa, Idli, South Indian Meals</p>
+            </div>
+
+            <div class="card">
+                <h3>Food Junction</h3>
+                <p>Chinese Food</p>
+                <p>Menu: Noodles, Fried Rice, Manchurian</p>
+            </div>
+
+            <div class="card">
+                <h3>Green Leaf</h3>
+                <p>Vegetarian Food</p>
+                <p>Menu: Salads, Veg Meals, Paneer Wrap</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Foodie - Online Food Ordering Website</p>
+    </footer>
+
+</body>
+</html>
